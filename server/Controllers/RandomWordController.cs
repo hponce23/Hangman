@@ -19,7 +19,7 @@ namespace MyBackendApp.Controllers
         [HttpGet]
 public async Task<IActionResult> GetRandomWord()
 {
-    var url = "https://random-word-api.vercel.app/api?words=1&minLength=5";
+    var url = "https://random-word-api.herokuapp.com/word?length=7";
     var response = await _httpClient.GetStringAsync(url);
     var words = JsonSerializer.Deserialize<string[]>(response);
 
